@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-09",
+  "timezone": "Australia/Melbourne",
+  "captured_at": "2026-12-08T23:30:21.492141+00:00",
+  "source": "https://orac2.info/hub/leaderboards/",
+  "data": {
+    "overall": {
+      "dusky": 690,
+      "icaijy": 577,
+      "WenDidIAsk": 564,
+      "quollcucumber": 508,
+      "Chez": 488,
+      "liangjeremy": 466,
+      "reechee": 414,
+      "jenny": 414,
+      "finehaveanormalusername": 404,
+      "henryho2": 386,
+      "HelperTcell": 347,
+      "Sirhc_47": 315,
+      "DamoCode": 312,
+      "aPerson": 286,
+      "Nick_Cpp": 274,
+      "BoBBBB364": 269,
+      "anson": 269,
+      "sumtec": 268,
+      "Math-Dragon": 266,
+      "BigD": 263,
+      "meisean2009": 260,
+      "teamcuddlepie": 260,
+      "5ilky": 255,
+      "AI_Test": 248,
+      "Andy": 241,
+      "yesokaybro": 227,
+      "no_talk_me_i_angy": 225,
+      "JimmyWu122": 223,
+      "OoogaDooga": 221,
+      "RainFox": 218
+    },
+    "recent": {
+      "week": {
+        "AI_Test": 248,
+        "Chez": 38,
+        "Nick_Cpp": 38,
+        "JimmyWu122": 35,
+        "jasper_pth": 31,
+        "bh14": 30,
+        "pencilsrgud": 30,
+        "Shillings2": 28,
+        "cynthia": 26
+      },
+      "month": {
+        "AI_Test": 248,
+        "eicosanoid67": 121,
+        "BoBBBB364": 49,
+        "Chez": 39,
+        "Nick_Cpp": 38,
+        "JimmyWu122": 36,
+        "sleepingjirachi": 36,
+        "GoldMichaelJR6955": 35,
+        "jasper_pth": 31
+      },
+      "year": {
+        "Chez": 385,
+        "wenbang": 327,
+        "liangjeremy": 311,
+        "DamoCode": 300,
+        "sumtec": 268,
+        "Math-Dragon": 251,
+        "AI_Test": 248,
+        "5ilky": 246,
+        "JimmyWu122": 223
+      }
+    }
+  }
+}
