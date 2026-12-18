@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-19",
+  "timezone": "Australia/Melbourne",
+  "captured_at": "2026-12-18T17:40:44.079182+00:00",
+  "source": "https://orac2.info/hub/leaderboards/",
+  "data": {
+    "overall": {
+      "dusky": 690,
+      "WenDidIAsk": 609,
+      "icaijy": 601,
+      "quollcucumber": 534,
+      "lauvi": 505,
+      "liangjeremy": 497,
+      "jenny": 434,
+      "finehaveanormalusername": 424,
+      "reechee": 414,
+      "henryho2": 386,
+      "HelperTcell": 363,
+      "DamoCode": 328,
+      "Sirhc_47": 315,
+      "Nick_Cpp": 299,
+      "yesokaybro": 292,
+      "BoBBBB364": 291,
+      "aPerson": 289,
+      "5ilky": 283,
+      "teamcuddlepie": 275,
+      "anson": 269,
+      "sumtec": 268,
+      "Math-Dragon": 266,
+      "BigD": 263,
+      "meisean2009": 260,
+      "Andy": 259,
+      "JimmyWu122": 251,
+      "no_talk_me_i_angy": 225,
+      "OoogaDooga": 221,
+      "RainFox": 218,
+      "AllOuttaLeeks": 213
+    },
+    "recent": {
+      "week": {
+        "pencilsrgud": 63,
+        "vectsort": 48,
+        "yesokaybro": 37,
+        "Andrew_Yuan": 36,
+        "RyanRyan": 29,
+        "Matthewwww": 28,
+        "WenDidIAsk": 26,
+        "icaijy": 24,
+        "bertchenanxiong": 22
+      },
+      "month": {
+        "pencilsrgud": 114,
+        "yesokaybro": 85,
+        "Nick_Cpp": 63,
+        "JimmyWu122": 63,
+        "Andrew_Yuan": 60,
+        "WenDidIAsk": 59,
+        "GoldMichaelJR6955": 56,
+        "lauvi": 55,
+        "wwang": 54
+      },
+      "year": {
+        "lauvi": 352,
+        "wenbang": 311,
+        "yesokaybro": 286,
+        "liangjeremy": 276,
+        "sumtec": 268,
+        "DamoCode": 254,
+        "JimmyWu122": 251,
+        "Math-Dragon": 251,
+        "5ilky": 249
+      }
+    }
+  }
+}
